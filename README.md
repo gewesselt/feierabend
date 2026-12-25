@@ -1,6 +1,6 @@
 # FEIERABEND
 
-Freitag, 17:01 Uhr. Die Untoten machen Überstunden. Du nicht. Ein Roguelite-Ballerspiel mit Deckbau, eigenem Hof und einem U-Bahn-Netz als Skilltree.
+Das Tor stand offen. Jetzt sind alle Tiere weg, und Feierabend ist erst, wenn sie wieder im Stall sind. Füttere sie, sammle sie in einer langen Schlange ein und bring sie heim. Mit Karten-Deck, Apfelbaum als Skilltree, eigenem Hof, Tierbuch und acht Welten.
 
 **[FEIERABEND.apk herunterladen](https://github.com/gewesselt/feierabend/releases/latest/download/FEIERABEND.apk)** (Android 9 oder neuer)
 
